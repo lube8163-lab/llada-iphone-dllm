@@ -1,0 +1,25 @@
+/external/
+/models/
+/artifacts/
+/logs/
+*.gguf
+*.part
+*.xcresult
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+*.xcworkspace/xcuserdata/
+xcuserdata/
+.DS_Store
+__pycache__/
+.venv/
+.derived-data/
+
+# Local credentials and Apple signing material
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+*.key
+*.mobileprovision
